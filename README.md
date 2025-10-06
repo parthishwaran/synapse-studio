@@ -1,4 +1,4 @@
-# Synapse Studio - Human-AI Creative Collaboration Platform
+# Artiflow - Human-AI Creative Collaboration Platform
 
 A cutting-edge platform that facilitates seamless collaboration between human creators and AI, featuring real-time emotional analysis and creative feedback.
 
